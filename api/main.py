@@ -1,6 +1,5 @@
 import json
-from datetime import datetime, timezone
-
+from datetime import datetime
 import joblib
 import pandas as pd
 from fastapi import FastAPI, HTTPException
